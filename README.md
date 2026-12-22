@@ -2,7 +2,7 @@
 
 Otimizador **simples e gratuito** para Windows 10 e 11. Remove apps que vêm com o Windows, desliga
 anúncios e telemetria, limpa arquivos temporários, controla os programas que abrem com o Windows, mostra a saúde do disco e da
-bateria e tem um **Modo Gamer de um clique**. Tudo o que ele muda pode ser desfeito.
+bateria, tem um **Modo Gamer de um clique** e **configurações de vídeo prontas para jogos de tiro**. Tudo o que ele muda pode ser desfeito.
 
 ![WinLeve - página Debloat](imagens/debloat.png)
 
@@ -18,6 +18,7 @@ Novidades e versões anteriores: [Releases](https://github.com/slfelipe/WinLeve-
 - Windows 10 ou 11. Pede permissão de administrador.
 - Instalador em Português do Brasil e English.
 - Instala em `C:\ProgramData\WinLeve`, com atalho na Área de Trabalho e desinstalador.
+- Em **Avançado**, no instalador, você escolhe quais menus quer (Limpeza, Saúde e Restaurar vêm sempre).
 - O WinLeve avisa quando sai uma versão nova (só avisa; o download é sempre seu).
 
 ## O que ele faz
@@ -27,8 +28,9 @@ Novidades e versões anteriores: [Releases](https://github.com/slfelipe/WinLeve-
 | **Debloat** | Remove apps pré-instalados e desliga anúncios, sugestões, Bing no Iniciar, Cortana, Copilot e telemetria. |
 | **Limpeza** | Apaga temporários e caches do sistema e mostra quanto liberou. Pode rodar sozinha uma vez por semana. Não toca em documentos, fotos, downloads nem senhas. |
 | **Inicializar** | Ativa e desativa os programas que abrem junto com o Windows (o mesmo mecanismo do Gerenciador de Tarefas). |
-| **Programas** | Lista os programas instalados, dos maiores para os menores, e desinstala os que você não usa mais. |
+| **Programas** | Lista os programas instalados, com editor, versão, tamanho e data, e desinstala os que você não usa mais. Clique no título de uma coluna para ordenar. |
 | **Modo Gamer** | Monte o seu perfil de ajustes para jogos e ligue/desligue com um clique (no menu ou por atalho). |
+| **Jogos** | Configurações de vídeo prontas para CS2, Apex Legends, Fortnite, VALORANT e PUBG, nos níveis Competitivo, Equilibrado e PC fraco, mostrando antes o que muda. |
 | **Avançado** | *Windows Performático*: tudo para desempenho máximo, ideal para PCs antigos, sem tirar funções do Windows. |
 | **Saúde** | Estado dos discos, espaço livre, saúde da bateria e o que mais ocupa espaço na sua pasta de usuário. |
 | **Restaurar** | Lista tudo o que foi alterado. Volte tudo ou só o que quiser; apps removidos são reinstalados. |
@@ -38,6 +40,14 @@ Novidades e versões anteriores: [Releases](https://github.com/slfelipe/WinLeve-
 Mostra o espaço livre no disco, quanto cada limpeza liberou e pode rodar sozinha uma vez por semana.
 
 ![Página Limpeza](imagens/limpeza.png)
+
+### Jogos
+
+Marque um nível por jogo e veja, ao lado, cada configuração como está agora e como vai ficar. Aplique com o
+jogo fechado; o arquivo original fica guardado e volta pela página Restaurar. Só aparecem os jogos instalados
+e abertos pelo menos uma vez.
+
+![Página Jogos](imagens/jogos.png)
 
 ### Modo Gamer (tema claro)
 
@@ -85,7 +95,8 @@ O mesmo QR Code e a chave estão no WinLeve, no botão **Pague um cafezinho ao d
 ## English
 
 **WinLeve** is a free and simple optimizer for Windows 10/11: it removes preinstalled apps, turns off ads
-and telemetry, cleans temporary files, manages startup programs and has a one-click **Gamer Mode**.
+and telemetry, cleans temporary files, manages startup programs, has a one-click **Gamer Mode** and
+**ready-made video settings for shooters** (CS2, Apex Legends, Fortnite, VALORANT and PUBG).
 Every change can be undone on the Restore page. It never touches Windows Defender, Firewall, UAC,
 SmartScreen or Windows Update.
 
