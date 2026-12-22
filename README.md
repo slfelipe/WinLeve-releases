@@ -1,8 +1,8 @@
 # WinLeve
 
 Otimizador **simples e gratuito** para Windows 10 e 11. Remove apps que vêm com o Windows, desliga
-anúncios e telemetria, limpa arquivos temporários, controla os programas que abrem com o Windows e tem
-um **Modo Gamer de um clique**. Tudo o que ele muda pode ser desfeito.
+anúncios e telemetria, limpa arquivos temporários, controla os programas que abrem com o Windows, mostra a saúde do disco e da
+bateria e tem um **Modo Gamer de um clique**. Tudo o que ele muda pode ser desfeito.
 
 ![WinLeve - página Debloat](imagens/debloat.png)
 
@@ -25,10 +25,12 @@ Novidades e versões anteriores: [Releases](https://github.com/slfelipe/WinLeve-
 | Página | Para quê |
 |---|---|
 | **Debloat** | Remove apps pré-instalados e desliga anúncios, sugestões, Bing no Iniciar, Cortana, Copilot e telemetria. |
-| **Limpeza** | Apaga temporários e caches do sistema. Não toca em documentos, fotos, downloads nem senhas. |
+| **Limpeza** | Apaga temporários e caches do sistema e mostra quanto liberou. Pode rodar sozinha uma vez por semana. Não toca em documentos, fotos, downloads nem senhas. |
 | **Inicializar** | Ativa e desativa os programas que abrem junto com o Windows (o mesmo mecanismo do Gerenciador de Tarefas). |
+| **Programas** | Lista os programas instalados, dos maiores para os menores, e desinstala os que você não usa mais. |
 | **Modo Gamer** | Monte o seu perfil de ajustes para jogos e ligue/desligue com um clique (no menu ou por atalho). |
 | **Avançado** | *Windows Performático*: tudo para desempenho máximo, ideal para PCs antigos, sem tirar funções do Windows. |
+| **Saúde** | Estado dos discos, espaço livre, saúde da bateria e o que mais ocupa espaço na sua pasta de usuário. |
 | **Restaurar** | Lista tudo o que foi alterado. Volte tudo ou só o que quiser; apps removidos são reinstalados. |
 
 ### Limpeza
@@ -59,6 +61,8 @@ Clique no número da versão, ao lado do nome WinLeve, para ver as novidades.
 - Antes de cada alteração, guarda o valor original; a página **Restaurar** desfaz tudo.
 - Opção de salvar um backup do registro antes de cada execução, e botão para criar ponto de restauração.
 - Não baixa nem instala nada sozinho. A única conexão com a internet é para ver se há versão nova.
+- Nada fica rodando em segundo plano: a limpeza automática (opcional) usa o Agendador de Tarefas do Windows.
+- Exporte a sua configuração e repita em outro PC.
 - Ao desinstalar, você escolhe se quer desfazer todas as alterações.
 
 ## Pague um cafezinho ao desenvolvedor ☕
