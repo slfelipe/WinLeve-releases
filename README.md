@@ -35,6 +35,8 @@ Novidades e versões anteriores: [Releases](https://github.com/slfelipe/WinLeve-
 
 ### Limpeza
 
+Mostra o espaço livre no disco, quanto cada limpeza liberou e pode rodar sozinha uma vez por semana.
+
 ![Página Limpeza](imagens/limpeza.png)
 
 ### Modo Gamer (tema claro)
@@ -42,6 +44,8 @@ Novidades e versões anteriores: [Releases](https://github.com/slfelipe/WinLeve-
 ![Página Modo Gamer no tema claro](imagens/modo-gamer-tema-claro.png)
 
 ### Windows Performático
+
+Também é aqui que você exporta a sua configuração para repetir em outro PC.
 
 ![Página Avançado - Windows Performático](imagens/windows-performatico.png)
 
